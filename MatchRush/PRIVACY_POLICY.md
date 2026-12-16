@@ -6,7 +6,7 @@ Last updated: 16 December 2026
 Match Rush (Android application ID `com.bplusplus.matchrush`) is provided by
 Bassam Abozaid. This policy explains how we handle information when you use
 Match Rush. For privacy questions or requests, contact
-[bssam2012@gmail.com](mailto:bssam2012@gmail.com).
+[matchrush@bplusplus.uk](mailto:matchrush@bplusplus.uk).
 
 ## Information we handle
 
@@ -128,7 +128,7 @@ sign-in, leave multiplayer rooms and sign out on your device. Signing out does
 not delete an account. Removing app data does not delete server records.
 
 To request access, correction or deletion of your Match Rush account and its
-associated personal data, email [bssam2012@gmail.com](mailto:bssam2012@gmail.com).
+associated personal data, email [matchrush@bplusplus.uk](mailto:matchrush@bplusplus.uk).
 For deletion, use the subject **Match Rush account deletion** and include the
 Google email address associated with your Match Rush account, or your guest
 player identifier if available. Do not send your Google password, authentication
@@ -161,4 +161,4 @@ material changes before they take effect.
 
 Bassam Abozaid, Match Rush
 
-Privacy and account deletion: [bssam2012@gmail.com](mailto:bssam2012@gmail.com).
+Privacy and account deletion: [matchrush@bplusplus.uk](mailto:matchrush@bplusplus.uk).
