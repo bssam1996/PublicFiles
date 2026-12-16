@@ -1,7 +1,7 @@
 # Match Rush Privacy Policy
 
 Effective date: 1 October 2026
-Last updated: 2 October 2026
+Last updated: 16 December 2026
 
 Match Rush (Android application ID `com.bplusplus.matchrush`) is provided by
 Bassam Abozaid. This policy explains how we handle information when you use
@@ -19,21 +19,23 @@ your scores and accuracy. Removing the app's data removes this local history.
 
 ### Google accounts and guests
 
-If you choose Google sign-in, Google and our authentication provider, Supabase,
-process your sign-in. Account information can include your Google account
-identifier, email address, name, profile picture and verification information
-made available through Google's sign-in process. We use this information to
-identify your account, restore access and link an existing guest when requested.
-We do not receive your Google password or request access to your Gmail messages,
-contacts or Google Drive files.
+If you choose Google sign-in, Google authenticates you in your browser and our
+Keycloak sign-in service processes the account identifier, name, email address
+and email verification status made available by Google. Match Rush stores a
+Keycloak account identifier and may use the name as your in-game display name.
+We use this information to create or restore your account and to link a guest
+account when you request it. The app can display your verified email address in
+the Account screen and store it on your device with your session. We do not
+receive your Google password or request access to your Gmail messages, contacts
+or Google Drive files.
 
 When guest multiplayer is available, it creates a guest account with a unique
-player identifier and a generated display name. Linking it to Google keeps that
-same player identifier. An unprotected guest may become inaccessible if its
-saved session is lost.
+player identifier and a generated display name. The service stores hashes of
+guest session credentials to verify access. Linking a guest account to Google
+preserves its player identifier and match history. A guest account without a
+Google link may become inaccessible if its saved session is lost.
 
-Email/password signup and recovery are not offered in the current app. A Google
-email address can still be stored as part of Google authentication.
+The current app offers account sign-in and recovery through Google.
 
 ### Multiplayer and service operation
 
@@ -45,18 +47,19 @@ For online play, we store information needed to run the game, including:
   times, penalties, completion status, placements and per-match statistics.
 - Request timing and limits used to protect the service from misuse.
 
-Our hosting and authentication services also receive connection information
-such as IP addresses, request timestamps and technical/error logs when you use
-online features. If you contact us, we receive your contact information and
-whatever information you include in your message.
+Our online and authentication services process connection information such as
+IP addresses and request timestamps for service operation and security.
+Technical and error logs may be kept for troubleshooting. If you contact us,
+we receive your contact information and whatever you include in your message.
 
 ### Information stored on your device
 
-The app stores authentication session information so you can return without
-signing in every time. It also stores temporary Google sign-in request metadata
-so an interrupted browser sign-in can resume. Gameplay and feedback settings
-are held in app memory for the current session. Clearing app data or uninstalling
-removes local app information, but does not automatically delete server accounts.
+The app uses secure storage on your device for authentication session information
+so you can return without signing in every time. It also saves temporary Google
+sign-in information to resume an interrupted browser sign-in. Gameplay and
+feedback settings are held in app memory for the current session. Clearing app
+data or uninstalling removes local app information. To delete your server
+account, use the request process below.
 
 The current app has no advertising, advertising identifiers or separate
 advertising/analytics SDK. It does not request access to your precise location,
@@ -69,10 +72,10 @@ create and synchronize multiplayer rooms, process moves and results, restore
 interrupted games, respond to support requests and maintain service security.
 We do not sell your personal information or use it for targeted advertising.
 
-Where applicable data-protection law requires a lawful basis, providing the
-requested online game service and account features supports performance of our
-service agreement; preventing abuse and maintaining reliability support our
-legitimate interests; and applicable legal requirements may require processing.
+Where applicable data-protection law requires a lawful basis, we process data
+to provide the requested online game and account features under our service
+agreement. Our legitimate interests include preventing abuse and keeping the
+service reliable. We also process information where required by law.
 When a feature requires consent, you can choose whether to use it and can withdraw
 that consent by contacting us or stopping use of that feature.
 
@@ -83,11 +86,19 @@ membership/readiness status and shared game results or performance information.
 The game's room views do not expose your Google email address or authentication
 tokens to other players.
 
-We use Supabase for hosted authentication, database storage and multiplayer
-synchronization. Google provides the optional sign-in service. These providers
-process information needed to deliver and protect their services. See
-[Supabase's privacy information](https://supabase.com/privacy) and
-[Google's Privacy Policy](https://policies.google.com/privacy).
+We operate the current Match Rush multiplayer service and store its account,
+profile and multiplayer records in PostgreSQL on our server. We use Keycloak
+for account authentication, Google for optional sign-in and Cloudflare to
+route and protect online traffic. Cloudflare can process IP addresses and
+other connection information when you use online features. See
+[Google's Privacy Policy](https://policies.google.com/privacy) and
+[Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+
+Older app versions that connect to the previous online service use Supabase for
+authentication, storage and multiplayer synchronization. Accounts and match
+history from that service do not transfer to the current service. You can use
+the contact details below for privacy requests about either service. See
+[Supabase's privacy information](https://supabase.com/privacy).
 
 We may disclose information when required by applicable law or a valid legal
 request, or when necessary to protect players and the security of the service.
@@ -100,11 +111,10 @@ Account information is retained while needed to provide access and recovery.
 Multiplayer records are kept as needed for room operation, reconnection, results
 and service security. Personal completed-match summaries are retained for account
 history after the room is removed, and are deleted when the player account is
-deleted. A room becoming inaccessible or expiring does not by itself
-mean all of its stored records have been erased. Records can remain until they
-are deleted through a request or service maintenance. Backups and technical logs
-may remain until the hosting provider's configured retention periods expire;
-information required for legal or security reasons may be kept longer.
+deleted. Stored records can remain after a room expires until we delete them
+through a request or service maintenance. Backups and technical logs may
+remain until their configured retention periods expire. We may retain
+information longer when needed for legal or security reasons.
 
 We restrict server access using account authentication and room access rules.
 The hosted service uses encrypted network connections. Local development builds
@@ -125,10 +135,10 @@ player identifier if available. Do not send your Google password, authentication
 tokens or other credentials. We may ask for reasonable verification before
 acting to prevent someone else from deleting your account.
 
-Deletion requests are handled through this contact channel; the current app
-does not have an automated account-deletion button. We will process verified
-requests and explain any information that must be retained for a legal or
-security reason. Deleting Match Rush data does not delete your Google account.
+We handle deletion requests by email. We will process verified requests and
+explain any information we must retain for a legal or security reason. This
+process applies to Match Rush data. You can manage your Google account directly
+with Google.
 Depending on your location, you may also have rights to a copy of your data,
 restriction or objection to processing, and to complain to your local privacy
 regulator. Contact us to exercise applicable rights.
@@ -149,6 +159,6 @@ material changes before they take effect.
 
 ## Contact
 
-Bassam Abozaid - Match Rush
+Bassam Abozaid, Match Rush
 
 Privacy and account deletion: [bssam2012@gmail.com](mailto:bssam2012@gmail.com).
