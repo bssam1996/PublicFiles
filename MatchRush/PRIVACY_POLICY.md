@@ -1,7 +1,7 @@
 # Match Rush Privacy Policy
 
 Effective date: 1 October 2026
-Last updated: 16 December 2026
+Last updated: 19 December 2026
 
 Match Rush (Android application ID `com.bplusplus.matchrush`) is provided by
 Bassam Abozaid. This policy explains how we handle information when you use
@@ -19,15 +19,23 @@ your scores and accuracy. Removing the app's data removes this local history.
 
 ### Google accounts and guests
 
-If you choose Google sign-in, Google authenticates you in your browser and our
-Keycloak sign-in service processes the account identifier, name, email address
-and email verification status made available by Google. Match Rush stores a
+If you choose Google sign-in, Google authenticates you through the Android
+account picker or your browser. Our Keycloak sign-in service processes the
+account identifier, name, email address and email verification status made
+available by Google. Match Rush stores a
 Keycloak account identifier and may use the name as your in-game display name.
 We use this information to create or restore your account and to link a guest
 account when you request it. The app can display your verified email address in
 the Account screen and store it on your device with your session. We do not
 receive your Google password or request access to your Gmail messages, contacts
 or Google Drive files.
+
+Native Google sign-in also uses Google Play Integrity to check whether your
+installation of Match Rush is recognized and licensed and whether the device
+meets integrity requirements. Google processes app and device integrity
+information, and our sign-in service verifies the resulting integrity token
+alongside the Google sign-in token. We use these checks to prevent fraudulent
+sign-ins and protect accounts. Browser sign-in remains available.
 
 When guest multiplayer is available, it creates a guest account with a unique
 player identifier and a generated display name. The service stores hashes of
@@ -88,8 +96,8 @@ tokens to other players.
 
 We operate the current Match Rush multiplayer service and store its account,
 profile and multiplayer records in PostgreSQL on our server. We use Keycloak
-for account authentication, Google for optional sign-in and Cloudflare to
-route and protect online traffic. Cloudflare can process IP addresses and
+for account authentication, Google for optional sign-in and Play Integrity,
+and Cloudflare to route and protect online traffic. Cloudflare can process IP addresses and
 other connection information when you use online features. See
 [Google's Privacy Policy](https://policies.google.com/privacy) and
 [Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/).
